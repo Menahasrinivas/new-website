@@ -3,46 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <title>Jaisurya Staffing Services</title>
+
+  <!-- ✅ MOBILE RESPONSIVE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- STYLES -->
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
+
 <body>
 
-<!-- HEADER -->
-<header class="header">
- <div class="logo">
-    <img src="images/logo.png" alt="Jaisurya Staffing Services Logo">
+  <header class="header">
+  <div class="logo">
+    <img src="images/logo.png" alt="Jaisurya Logo">
   </div>
-  <nav>
+
+  <!-- HAMBURGER -->
+  <div class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navMenu">
     <a href="#">Home</a>
     <a href="#">About</a>
     <a href="#">Services</a>
-      <a href="#">Our Team</a>
+    <a href="#">Our Team</a>
     <a href="#">Why Choose Us</a>
     <a href="#">Contact</a>
-    <a class="btn" href="#">Apply Now</a>
+    <a href="#" class="btn">Apply Now</a>
   </nav>
 </header>
 
-<!-- HERO / BANNER -->
-<section class="hero">
 
-  <!-- BACKGROUND IMAGE -->
+<!-- ================= HERO ================= -->
+<section class="hero">
   <img src="images/hero.jpg" alt="Jaisurya Banner" class="hero-img">
 
-  <!-- CONTENT -->
-  <div class="hero-content">
+  <div class="hero-content" data-aos="zoom-in">
     <h1>Your Trusted Staffing & HR Partner</h1>
     <p>One-stop solution for Contract Staffing, Recruitment & HR Services</p>
     <a href="#" class="btn">Get Started</a>
   </div>
-
 </section>
 
-<!-- STATS -->
-<section class="stats">
+<!-- ================= STATS ================= -->
+<section class="stats" data-aos="fade-up">
   <div>
     <h2>18+</h2>
     <p>Years Experience</p>
@@ -57,55 +68,57 @@
   </div>
 </section>
 
-<!-- ABOUT -->
+<!-- ================= ABOUT ================= -->
 <section class="about">
-  <img src="images/about.jpg" alt="image">
-  <div class="about-text">
-    <h2>About Us</h2>
-    <p>
-      Jaisurya Staffing Services Pvt Ltd delivers end-to-end staffing,
-      recruitment, and HR solutions for leading corporate clients.
-      As a Temporary staffing service companies,<br> We offer complete solutions where job seekers are mapped to the job requirement using comprehensive profiling techniques.
-       Each profiling is done as per the requirement of the employer with regards to the managerial, technical, logical, analytical, communicative and motivational factors required for the job. 
+  <div class="container about-wrap">
 
- 
-    </p>
+    <img src="images/about.jpg" alt="About Jaisurya" data-aos="fade-right">
+
+    <div class="about-text" data-aos="fade-left">
+      <h2>About Us</h2>
+      <p>
+        Jaisurya Staffing Services Pvt Ltd delivers end-to-end staffing,
+        recruitment, and HR solutions for leading corporate clients.
+        As a temporary staffing service company, we map job seekers to the
+        right job requirements using comprehensive profiling techniques.
+      </p>
+    </div>
+
   </div>
 </section>
 
-<!-- SERVICES -->
+<!-- ================= SERVICES ================= -->
 <section class="services">
-  <h2>Our Services</h2>
+  <h2 data-aos="fade-up">Our Services</h2>
 
   <div class="service-grid">
-    <div class="card">
+    <div class="card" data-aos="zoom-in">
       <img src="images/service1.jpg" alt="">
       <h3>Contract Staffing</h3>
     </div>
 
-    <div class="card">
+    <div class="card" data-aos="zoom-in" data-aos-delay="100">
       <img src="images/service2.jpg" alt="">
       <h3>Temporary Staffing</h3>
     </div>
 
-    <div class="card">
+    <div class="card" data-aos="zoom-in" data-aos-delay="200">
       <img src="images/service3.jpg" alt="">
       <h3>Recruitment Services</h3>
     </div>
 
-    <div class="card">
+    <div class="card" data-aos="zoom-in" data-aos-delay="300">
       <img src="images/services4.jpg" alt="">
       <h3>Statutory Compliance</h3>
     </div>
   </div>
 </section>
 
-<!-- WHY CHOOSE US -->
+<!-- ================= WHY CHOOSE US ================= -->
 <section class="why-choose-us">
-  <div class="why-container">
+  <div class="container why-container">
 
-    <!-- LEFT CONTENT -->
-    <div class="why-content">
+    <div class="why-content" data-aos="fade-right">
       <h2>Why Choose Us</h2>
       <p class="why-subtitle">
         A Preferred Service Provider among Contract Staffing Service Companies
@@ -114,99 +127,93 @@
       <h3>Our Value Addition to Clients</h3>
 
       <ul class="why-list">
-        <li>Suitable candidates sourced at budgetary cost with complete Background Verification (BGV)</li>
-        <li>Committed to delivering quality HR services to both clients and candidates</li>
-        <li>Strong and timely mobilization of resources to meet employer requirements</li>
-        <li>Quick replacement of resources resulting in reduced operational costs, supervision, overheads and paperwork</li>
-        <!-- <li>No long-term liability to the organization</li>
-        <li>Highest level of statutory compliance</li>
-        <li>Timely salary payments to employees</li>
-        <li>Effective handling of workforce-related issues</li>
-        <li>Improved efficiency at work and enhanced focus on core business activities</li>
-      </ul> -->
+        <li>Budget-friendly candidate sourcing with complete BGV</li>
+        <li>High-quality HR services for clients and candidates</li>
+        <li>Quick mobilization of resources</li>
+        <li>Reduced operational and administrative costs</li>
+      </ul>
 
       <p class="why-highlight">
-        A Trusted Partner in Contract Staffing Services and Temporary Staffing Services
+        A Trusted Partner in Contract & Temporary Staffing Services
       </p>
     </div>
 
-    <!-- RIGHT IMAGE -->
-    <div class="why-image">
+    <div class="why-image" data-aos="fade-left">
+      <!-- 🔥 NO SPACE IN FILE NAME -->
       <img src="images/why choose.jpg" alt="Why Choose Jaisurya">
     </div>
 
   </div>
 </section>
 
-<!-- BENEFITS TO EMPLOYEES -->
+<!-- ================= BENEFITS ================= -->
 <section class="employee-benefits">
-  <div class="benefits-wrapper">
+  <div class="container benefits-wrapper">
 
-    <!-- LEFT IMAGE -->
-    <div class="benefits-image">
+    <div class="benefits-image" data-aos="fade-right">
       <img src="images/benefits.jpg" alt="Employee Benefits">
     </div>
 
-    <!-- RIGHT CONTENT -->
-    <div class="benefits-content">
+    <div class="benefits-content" data-aos="fade-left">
       <h2>Benefits to Employees</h2>
       <p class="benefits-subtitle">
-        Ensuring security, growth and statutory compliance for our workforce
+        Ensuring security, growth and statutory compliance
       </p>
 
       <ul class="benefits-list">
-        <li>Appointment letter and ID card for all employees deployed through temporary staffing services</li>
-        <li>Coverage under ESI / EPF / WC schemes as per statutory norms</li>
-        <li>Medical and Personal Accident Insurance as applicable</li>
-        <li>Pay slips and Form 16 provided regularly</li>
-        <!-- <li>Guidance and support to avail statutory benefits</li>
-        <li>Performance-based rewards and recognition</li>
-        <li>Support for on-roll absorption through a structured migration process</li>
-        <li>Proper relieving formalities including service certificate and timely PF settlement</li> -->
+        <li>Appointment letter & ID card</li>
+        <li>ESI / EPF / WC coverage</li>
+        <li>Medical & accident insurance</li>
+        <li>Pay slips & Form 16</li>
       </ul>
     </div>
 
   </div>
 </section>
 
-
-
-<!-- CTA -->
-<section class="cta">
+<!-- ================= CTA ================= -->
+<section class="cta" data-aos="fade-up">
   <h2>Looking for Reliable Staffing Solutions?</h2>
   <a href="#contact" class="cta-btn">Contact Us</a>
 </section>
 
-<!-- FOOTER -->
+<!-- ================= FOOTER ================= -->
 <footer class="footer">
   <div class="footer-inner">
+    <div>© 2025 Jaisurya Staffing Services Pvt Ltd</div>
 
-    <!-- LEFT -->
-    <div class="footer-center">
-      © 2025 Jaisurya Staffing Services Pvt Ltd
-    </div>
-
-    <!-- RIGHT -->
     <div class="footer-right">
       <div class="footer-phone">
         <i class="fas fa-phone"></i> 98400 75181
       </div>
 
       <div class="footer-social">
-        <a href="#" aria-label="Facebook">
-          <i class="fab fa-facebook-f"></i>
-        </a>
-        <a href="https://wa.me/919840075181" target="_blank" aria-label="WhatsApp">
-          <i class="fab fa-whatsapp"></i>
-        </a>
-        <a href="#" aria-label="LinkedIn">
-          <i class="fab fa-linkedin-in"></i>
-        </a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/919840075181" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
       </div>
     </div>
-
   </div>
 </footer>
+
+<!-- ================= AOS SCRIPT ================= -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 900,
+    easing: 'ease-in-out',
+    once: true,
+    disable: false
+  });
+</script>
+<script>
+  const menuToggle = document.getElementById("menuToggle");
+  const navMenu = document.getElementById("navMenu");
+
+  menuToggle.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+  });
+</script>
 
 
 
